@@ -8,7 +8,7 @@ const toIFrame = (url, width, height) =>
   src="https://carbon.now.sh/embed${url}"
   width="${width}px"
   height="${height}px"
-  style="width:${width}px; height:${height}px; border:0; overflow:auto;"
+  style="width:${width}px; max-width:100%; height:${height}px; border:0; overflow:auto;"
   sandbox="allow-scripts allow-same-origin"
   scrolling="auto">
 </iframe>
