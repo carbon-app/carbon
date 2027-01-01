@@ -255,6 +255,7 @@ class Carbon extends React.PureComponent {
           {`
             .container {
               position: relative;
+              box-sizing: border-box;
               min-width: ${config.widthAdjustment ? '90px' : 'auto'};
               max-width: ${config.widthAdjustment ? '1024px' : 'none'};
               ${config.widthAdjustment ? '' : `width: ${config.width}px;`}
@@ -370,7 +371,7 @@ class Carbon extends React.PureComponent {
                 user-select: text;
               }
               .container {
-                max-width: 480px;
+                max-width: 100%;
               }
             }
 
