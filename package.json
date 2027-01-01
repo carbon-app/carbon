@@ -91,6 +91,7 @@
   },
   "lint-staged": {
     "*.js": [
+      "npm run lint",
       "prettier --config .prettierrc --write"
     ],
     ".all-contributorsrc": [
